@@ -1,5 +1,6 @@
 import "package:flutter/material.dart";
 import 'package:random_project_name/block.dart';
+import 'package:random_project_name/component/mood_selector.dart';
 
 class Home extends StatelessWidget {
   final bool isDarkMode;
@@ -49,7 +50,7 @@ class Home extends StatelessWidget {
             ),
             const SizedBox(height: 30),
             const Text(
-              "Shee Shu Ting",
+              "Li ZiMing",
               style: TextStyle(
                 color: Color.fromARGB(255, 6, 6, 97),
                 fontSize: 28,
@@ -59,6 +60,11 @@ class Home extends StatelessWidget {
             ),
             // Cointainer
             const SizedBox(height: 10),
+            // section for Mood selector
+            const MoodSelector(),
+
+            const SizedBox(height: 10),
+
             Container(
               padding: const EdgeInsets.symmetric(
                 horizontal: 19,
@@ -88,7 +94,7 @@ class Home extends StatelessWidget {
             ),
             const SizedBox(height: 30),
             const Padding(
-              padding: EdgeInsets.symmetric(horizontal: 14),
+              padding: const EdgeInsets.symmetric(horizontal: 14),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
